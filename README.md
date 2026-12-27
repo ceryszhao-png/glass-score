@@ -4,6 +4,8 @@
 
 ![随附练习谱的 Blender 实渲，第 93 帧](docs/preview.jpg)
 
+**直接预览**　[下载可编辑的 Blender 示例](https://github.com/ceryszhao-png/glass-score/raw/refs/heads/main/examples/exercise.blend)。打开后停在上图所示的第 93 帧，按 Shift + 左方向键回到开头，空格播放。示例为 20 秒静音练习动画，已经内嵌谱面，只需要 Blender 5.2。换自己的乐谱时再安装生成工具。
+
 ## 第一次运行
 
 使用 Blender 5.2 和 Python 3.12。以下流程在 macOS 和 Blender 5.2.2 LTS 上验证过。生成过程在本机完成，首次安装依赖需要联网。
@@ -51,7 +53,7 @@ python3.12 -m venv .venv
 
 - `--hop-scale` 控制弹跳高度，默认 0.8，调小可贴近谱面。`--look-ahead` 控制镜头提前量，默认 0.35 秒。
 - `--view-width` 是最小取景宽度，默认 11.5 个场景单位。程序用全曲小球的运动范围确定一个固定机位距离，给球体边缘留出余量。默认输出 1280 × 720、24 fps、16 采样。
-- 默认静音。可用 `--audio` 加入有权使用、已对齐速度的本地录音，从第一帧开始。工具不合成演奏，也不会自动匹配录音的自由速度。成品工程包含该音频，分享前请检查。
+- 默认静音。可用 `--audio` 加入有权使用、已对齐速度的本地录音，从第一帧开始。工具不合成演奏，也不会自动匹配录音的自由速度。工程包含该音频，Blender 还可能保存本机路径信息。公开分享前请检查工程内容及元数据。
 - 按书写顺序播放一遍。需要反复、跳房子或返始时，请先展开并导出完整演奏顺序。上下谱表分别用金色、蓝色表示，跨谱表时以谱表为准。每个谱表最多同时显示四颗球，较大和弦保留最高四个音的球，白色谱面仍显示完整和弦。无独立时值的装饰音可能没有单独的落点。
 
 ## 实现与验证
@@ -64,6 +66,8 @@ python3.12 -m venv .venv
 ```
 
 ## English quick start
+
+[Download the editable 20-second demo](https://github.com/ceryszhao-png/glass-score/raw/refs/heads/main/examples/exercise.blend) to preview the animation with just Blender 5.2. Press Shift + Left Arrow to rewind, then Space to play.
 
 Generate a self-contained, editable Blender 5.2 scene from a one- or two-staff MusicXML score. Install Blender and uv, then run the following command from the repository root.
 

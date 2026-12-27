@@ -25,4 +25,5 @@ dist/
 *.pdf
 *.json
 !examples/exercise.musicxml
+!examples/exercise.blend
 !docs/preview.jpg
